@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn Weekly Watchlist"
+  short_description: "Curate LinkedIn posts and comment highlights"
+  default_prompt: "Use $linkedin-weekly-watchlist to refresh my last two completed weeks in Google Sheets."
